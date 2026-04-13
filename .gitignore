@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.h5
+*.pkl
+uploads/
+.ipynb_brain_tumor/MRI/
+MRI/
+.env
+venv/
+XAI-Based Intelligent URT/
